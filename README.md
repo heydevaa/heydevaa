@@ -65,6 +65,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0209-minimum-size-subarray-sum](https://github.com/heydevaa/heydevaa/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/heydevaa/heydevaa/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/heydevaa/heydevaa/tree/main/0283-move-zeroes/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/heydevaa/heydevaa/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -127,6 +128,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/heydevaa/heydevaa/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/heydevaa/heydevaa/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/heydevaa/heydevaa/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
@@ -141,6 +143,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0015-3sum](https://github.com/heydevaa/heydevaa/tree/main/0015-3sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/heydevaa/heydevaa/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
@@ -154,6 +157,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/heydevaa/heydevaa/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/heydevaa/heydevaa/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/heydevaa/heydevaa/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/heydevaa/heydevaa/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
@@ -192,6 +196,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/heydevaa/heydevaa/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0705-design-hashset](https://github.com/heydevaa/heydevaa/tree/main/0705-design-hashset/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
@@ -216,6 +221,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/heydevaa/heydevaa/tree/main/0136-single-number/) | Easy |
+| [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
