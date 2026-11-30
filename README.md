@@ -56,6 +56,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/heydevaa/heydevaa/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/heydevaa/heydevaa/tree/main/0015-3sum/) | Medium |
 | [0054-spiral-matrix](https://github.com/heydevaa/heydevaa/tree/main/0054-spiral-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0088-merge-sorted-array/) | Easy |
@@ -197,6 +198,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/heydevaa/heydevaa/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/heydevaa/heydevaa/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
