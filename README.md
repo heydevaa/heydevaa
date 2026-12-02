@@ -117,6 +117,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/heydevaa/heydevaa/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0125-valid-palindrome](https://github.com/heydevaa/heydevaa/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/heydevaa/heydevaa/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
@@ -148,6 +149,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0015-3sum](https://github.com/heydevaa/heydevaa/tree/main/0015-3sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0088-merge-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/heydevaa/heydevaa/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -204,6 +206,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/heydevaa/heydevaa/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/heydevaa/heydevaa/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
