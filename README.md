@@ -119,6 +119,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0125-valid-palindrome](https://github.com/heydevaa/heydevaa/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/heydevaa/heydevaa/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
 | [1208-get-equal-substrings-within-budget](https://github.com/heydevaa/heydevaa/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
@@ -211,6 +212,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/heydevaa/heydevaa/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0705-design-hashset](https://github.com/heydevaa/heydevaa/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
@@ -219,6 +221,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -241,4 +244,8 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
