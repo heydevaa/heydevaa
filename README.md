@@ -136,6 +136,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
+| [0231-power-of-two](https://github.com/heydevaa/heydevaa/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/heydevaa/heydevaa/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/heydevaa/heydevaa/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
@@ -243,6 +244,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/heydevaa/heydevaa/tree/main/0136-single-number/) | Easy |
+| [0231-power-of-two](https://github.com/heydevaa/heydevaa/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
@@ -260,4 +262,8 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/heydevaa/heydevaa/tree/main/0169-majority-element/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/heydevaa/heydevaa/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
