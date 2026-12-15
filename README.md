@@ -121,6 +121,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/heydevaa/heydevaa/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
 | [1208-get-equal-substrings-within-budget](https://github.com/heydevaa/heydevaa/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
@@ -158,6 +159,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/heydevaa/heydevaa/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/heydevaa/heydevaa/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/heydevaa/heydevaa/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/heydevaa/heydevaa/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -218,6 +220,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0350-intersection-of-two-arrays-ii](https://github.com/heydevaa/heydevaa/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
 | [0705-design-hashset](https://github.com/heydevaa/heydevaa/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
@@ -248,6 +251,7 @@ To get solid problem-solving skills and to build more good projects and grow as 
 | [0231-power-of-two](https://github.com/heydevaa/heydevaa/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/heydevaa/heydevaa/tree/main/0342-power-of-four/) | Easy |
+| [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
