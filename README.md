@@ -1,55 +1,31 @@
-# Hi, I'm Devanshu
+# Hi, I'm Devanshu Pawar
 
-I am B. Tech in Computer Science and Engineering (CSE) with Data Science & AI as interests and passionate about developing software solutions. I'm currently enhancing my problem-solving skills in Java and DSA and working on few useful projects.
+B.Tech student in **Computer Science and Engineering (Artificial Intelligence & Data Science)** at **Lakshmi Narain College of Technology, Bhopal**. I’m strengthening my Java problem-solving skills and building practical software projects.
 
-## What I'm Currently Working On
+## Current Focus
 
-- Data Structures & Algorithms in Java
-- Python and Data Science
-- Full Stack Development
-- Problem solving at Leet Code
-- Building useful projects
+- Data structures and algorithms in Java
+- Python and data science
+- Full-stack development
+- Coding practice on LeetCode
 
-## Tech Stack
+## Project
 
-### Languages
-- Java
-- Python
-- SQL
+### Student Performance Analysis System
+**Flask · SQLite**
 
-### Web & Development
-- HTML
-- CSS
-- JavaScript
-- Flask
-- SQLite
+A project focused on student performance analysis.
 
-### Tools
-- Git
-- GitHub
-- Vs Code
+## Skills and Tools
 
-## Projects
+- **Languages:** Java, Python, SQL, JavaScript
+- **Web:** HTML, CSS, Flask
+- **Database:** SQLite
+- **Tools:** Git, GitHub, VS Code
 
-- **Student Performance Analysis System** - Flask, sqlite Powered Project
+## Coding Practice
 
-The list of projects will grow as i build.
-
-## Currently learning
-
-- DSA and problem-solving
-- Python for Data Science
-- Machine learning
-- Full Stack Development
-
-## Education
-- Pursuing B. Tech in CSE-Artifical Intelligence & Data Science from Lakshmi Narayan College of Technology, Bhopal
-- Completed Senior Secondary Education from Kendriya Vidyalaya Sarni
-- Completed Secondary Education from Kendriya Vidyalaya Sarni
-
-## Goal
-
-To get solid problem-solving skills and to build more good projects and grow as a developer in Data Science and AI.
+I keep my LeetCode solutions in this repository. The topic index below is generated from those solutions.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
