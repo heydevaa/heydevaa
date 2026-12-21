@@ -95,6 +95,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/heydevaa/heydevaa/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0125-valid-palindrome](https://github.com/heydevaa/heydevaa/tree/main/0125-valid-palindrome/) | Easy |
+| [0205-isomorphic-strings](https://github.com/heydevaa/heydevaa/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
 | [0383-ransom-note](https://github.com/heydevaa/heydevaa/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/heydevaa/heydevaa/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -189,6 +190,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [0003-longest-substring-without-repeating-characters](https://github.com/heydevaa/heydevaa/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0169-majority-element](https://github.com/heydevaa/heydevaa/tree/main/0169-majority-element/) | Easy |
 | [0202-happy-number](https://github.com/heydevaa/heydevaa/tree/main/0202-happy-number/) | Easy |
+| [0205-isomorphic-strings](https://github.com/heydevaa/heydevaa/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/heydevaa/heydevaa/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/heydevaa/heydevaa/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/heydevaa/heydevaa/tree/main/0242-valid-anagram/) | Easy |
