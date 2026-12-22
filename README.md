@@ -67,6 +67,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/heydevaa/heydevaa/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/heydevaa/heydevaa/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -211,6 +212,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+| [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +222,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
