@@ -65,6 +65,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1929-concatenation-of-array](https://github.com/heydevaa/heydevaa/tree/main/1929-concatenation-of-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/heydevaa/heydevaa/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/heydevaa/heydevaa/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/heydevaa/heydevaa/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -212,6 +213,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
@@ -224,6 +226,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 ## Linked List
@@ -246,6 +249,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [0268-missing-number](https://github.com/heydevaa/heydevaa/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/heydevaa/heydevaa/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
