@@ -113,6 +113,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/heydevaa/heydevaa/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/heydevaa/heydevaa/tree/main/2024-maximize-the-confusion-of-an-exam/) | Medium |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/heydevaa/heydevaa/tree/main/2068-check-whether-two-strings-are-almost-equivalent/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/heydevaa/heydevaa/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/heydevaa/heydevaa/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/heydevaa/heydevaa/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
@@ -213,6 +214,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/heydevaa/heydevaa/tree/main/2068-check-whether-two-strings-are-almost-equivalent/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -226,6 +228,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/heydevaa/heydevaa/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/heydevaa/heydevaa/tree/main/2068-check-whether-two-strings-are-almost-equivalent/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/heydevaa/heydevaa/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
