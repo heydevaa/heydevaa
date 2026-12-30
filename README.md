@@ -50,6 +50,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [0485-max-consecutive-ones](https://github.com/heydevaa/heydevaa/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/heydevaa/heydevaa/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0705-design-hashset](https://github.com/heydevaa/heydevaa/tree/main/0705-design-hashset/) | Easy |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/heydevaa/heydevaa/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/heydevaa/heydevaa/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/heydevaa/heydevaa/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/heydevaa/heydevaa/tree/main/1052-grumpy-bookstore-owner/) | Medium |
@@ -210,6 +211,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [0389-find-the-difference](https://github.com/heydevaa/heydevaa/tree/main/0389-find-the-difference/) | Easy |
 | [0705-design-hashset](https://github.com/heydevaa/heydevaa/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/heydevaa/heydevaa/tree/main/0771-jewels-and-stones/) | Easy |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/heydevaa/heydevaa/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/heydevaa/heydevaa/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/heydevaa/heydevaa/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/heydevaa/heydevaa/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -274,4 +276,8 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/heydevaa/heydevaa/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/heydevaa/heydevaa/tree/main/0342-power-of-four/) | Easy |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/heydevaa/heydevaa/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 <!---LeetCode Topics End-->
