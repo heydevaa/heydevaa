@@ -71,6 +71,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/heydevaa/heydevaa/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/heydevaa/heydevaa/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +130,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/heydevaa/heydevaa/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/heydevaa/heydevaa/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/heydevaa/heydevaa/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/heydevaa/heydevaa/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -221,6 +223,7 @@ I keep my LeetCode solutions in this repository. The topic index below is genera
 | [2404-most-frequent-even-element](https://github.com/heydevaa/heydevaa/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/heydevaa/heydevaa/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/heydevaa/heydevaa/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/heydevaa/heydevaa/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
